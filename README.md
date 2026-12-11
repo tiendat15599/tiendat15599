@@ -49,13 +49,13 @@
 
 
 <!--START_SECTION:waka-->
-![Code Time](http://img.shields.io/badge/Code%20Time-3%2C020%20hrs%2039%20mins-blue?style=flat)
+![Code Time](http://img.shields.io/badge/Code%20Time-3%2C020%20hrs%2044%20mins-blue?style=flat)
 
 ![AI Code Time](http://img.shields.io/badge/AI%20Code%20Time-93%20hrs%2038%20mins-blue?style=flat)
 
 **🐱 My GitHub Data** 
 
-> 📦 289.5 kB Used in GitHub's Storage 
+> 📦 290.2 kB Used in GitHub's Storage 
  > 
 > 🏆 15 Contributions in the Year 2026
  > 
@@ -90,44 +90,44 @@ Sunday                   359 commits         ████░░░░░░░�
 
 ```text
 💬 Programming Languages: 
-Other                    9 hrs 11 mins       ███████████░░░░░░░░░░░░░░   43.85 % 
-Markdown                 4 hrs 1 min         █████░░░░░░░░░░░░░░░░░░░░   19.17 % 
-PHP                      3 hrs 33 mins       ████░░░░░░░░░░░░░░░░░░░░░   17.00 % 
-Python                   2 hrs 21 mins       ███░░░░░░░░░░░░░░░░░░░░░░   11.22 % 
-JSON                     31 mins             █░░░░░░░░░░░░░░░░░░░░░░░░   02.53 % 
+Other                    7 hrs 13 mins       █████████████░░░░░░░░░░░░   50.03 % 
+Markdown                 3 hrs 2 mins        █████░░░░░░░░░░░░░░░░░░░░   21.04 % 
+Python                   2 hrs 3 mins        ████░░░░░░░░░░░░░░░░░░░░░   14.25 % 
+PHP                      53 mins             ██░░░░░░░░░░░░░░░░░░░░░░░   06.18 % 
+Groff                    23 mins             █░░░░░░░░░░░░░░░░░░░░░░░░   02.73 % 
 
 🔥 Editors: 
-Claude Code              11 hrs 53 mins      ██████████████░░░░░░░░░░░   56.71 % 
-NavicatPremium           3 hrs 45 mins       ████░░░░░░░░░░░░░░░░░░░░░   17.95 % 
-SSH,Telnet,Rlogin,andSUPD2 hrs 8 mins        ███░░░░░░░░░░░░░░░░░░░░░░   10.25 % 
-FileZillaFTPClient       1 hr 12 mins        █░░░░░░░░░░░░░░░░░░░░░░░░   05.78 % 
-MicrosoftExcel           46 mins             █░░░░░░░░░░░░░░░░░░░░░░░░   03.71 % 
+Claude Code              7 hrs 41 mins       █████████████░░░░░░░░░░░░   53.31 % 
+NavicatPremium           2 hrs 48 mins       █████░░░░░░░░░░░░░░░░░░░░   19.47 % 
+FileZillaFTPClient       1 hr 1 min          ██░░░░░░░░░░░░░░░░░░░░░░░   07.14 % 
+SSH,Telnet,Rlogin,andSUPD55 mins             ██░░░░░░░░░░░░░░░░░░░░░░░   06.44 % 
+MicrosoftExcel           40 mins             █░░░░░░░░░░░░░░░░░░░░░░░░   04.64 % 
 
 💻 Operating System: 
-Windows                  20 hrs 56 mins      █████████████████████████   99.89 % 
-Linux                    1 min               ░░░░░░░░░░░░░░░░░░░░░░░░░   00.11 % 
+Windows                  14 hrs 19 mins      █████████████████████████   99.31 % 
+Linux                    5 mins              ░░░░░░░░░░░░░░░░░░░░░░░░░   00.69 % 
 ```
 
 🤖 **AI Coding This Week** 
 
 ```text
-⏱ AI Coding Time: 12 hrs 17 mins (58.65%)
+⏱ AI Coding Time: 7 hrs 44 mins (53.64%)
 
-✍️ 7,673 lines written by AI, 10,067 lines written by hand (43.25% AI-written)
+✍️ 2,333 lines written by AI, 10,069 lines written by hand (18.81% AI-written)
 
-🔤 9,537,165 Input Tokens, 2,520,168 Output Tokens
+🔤 5,348,146 Input Tokens, 1,377,518 Output Tokens
 
-💵 $151.77 Estimated AI Cost This Week
+💵 $83.91 Estimated AI Cost This Week
 
-🧠 17 AI Sessions, 117 AI Prompts
+🧠 13 AI Sessions, 81 AI Prompts
 
-Opus                     7,838 lines         █████████████████████████   100.00 % 
+Opus                     2,490 lines         █████████████████████████   100.00 % 
 
 🔎 AI Coding Insights:
-⚖️ Balanced with AI — 43.25% of written lines came from AI
-📚 Verbose Prompter — average 4,075 characters per prompt
-🔁 Iterative Prompter — average 7 prompts per session
-🔍 Hands-On Reviewer — 61.66% of changed lines were hand-edited
+🧑‍💻 Mostly Hands-On — 18.81% of written lines came from AI
+📚 Verbose Prompter — average 4,366 characters per prompt
+🔁 Iterative Prompter — average 6 prompts per session
+🔍 Hands-On Reviewer — 80.18% of changed lines were hand-edited
 ```
 
 **I Mostly Code in PHP** 
@@ -143,5 +143,5 @@ Batchfile                1 repo              █░░░░░░░░░░�
 
 
 
- Last Updated on 10/12/2026 09:16:30 UTC
+ Last Updated on 11/12/2026 05:32:17 UTC
 <!--END_SECTION:waka-->
