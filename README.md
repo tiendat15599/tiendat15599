@@ -49,13 +49,13 @@
 
 
 <!--START_SECTION:waka-->
-![Code Time](http://img.shields.io/badge/Code%20Time-3%2C022%20hrs%2047%20mins-blue?style=flat)
+![Code Time](http://img.shields.io/badge/Code%20Time-3%2C024%20hrs%207%20mins-blue?style=flat)
 
 ![AI Code Time](http://img.shields.io/badge/AI%20Code%20Time-93%20hrs%2038%20mins-blue?style=flat)
 
 **🐱 My GitHub Data** 
 
-> 📦 291.2 kB Used in GitHub's Storage 
+> 📦 291.3 kB Used in GitHub's Storage 
  > 
 > 🏆 15 Contributions in the Year 2026
  > 
@@ -90,44 +90,44 @@ Sunday                   359 commits         ████░░░░░░░�
 
 ```text
 💬 Programming Languages: 
-Other                    3 hrs 48 mins       ███████████░░░░░░░░░░░░░░   44.90 % 
-PHP                      1 hr 34 mins        █████░░░░░░░░░░░░░░░░░░░░   18.51 % 
-Python                   1 hr 31 mins        ████░░░░░░░░░░░░░░░░░░░░░   17.92 % 
-Markdown                 57 mins             ███░░░░░░░░░░░░░░░░░░░░░░   11.23 % 
-Text                     11 mins             █░░░░░░░░░░░░░░░░░░░░░░░░   02.35 % 
+Python                   2 hrs 25 mins       █████████░░░░░░░░░░░░░░░░   36.74 % 
+PHP                      1 hr 44 mins        ███████░░░░░░░░░░░░░░░░░░   26.40 % 
+Other                    1 hr 32 mins        ██████░░░░░░░░░░░░░░░░░░░   23.51 % 
+Markdown                 45 mins             ███░░░░░░░░░░░░░░░░░░░░░░   11.54 % 
+HTTP Request             4 mins              ░░░░░░░░░░░░░░░░░░░░░░░░░   01.24 % 
 
 🔥 Editors: 
-Claude Code              2 hrs 23 mins       ███████░░░░░░░░░░░░░░░░░░   28.09 % 
-PhpStorm                 1 hr 34 mins        █████░░░░░░░░░░░░░░░░░░░░   18.53 % 
-NavicatPremium           1 hr 15 mins        ████░░░░░░░░░░░░░░░░░░░░░   14.85 % 
-PyCharm                  45 mins             ██░░░░░░░░░░░░░░░░░░░░░░░   08.84 % 
-MicrosoftOneNote         39 mins             ██░░░░░░░░░░░░░░░░░░░░░░░   07.82 % 
+PhpStorm                 1 hr 47 mins        ███████░░░░░░░░░░░░░░░░░░   27.19 % 
+PyCharm                  1 hr 40 mins        ██████░░░░░░░░░░░░░░░░░░░   25.56 % 
+Claude Code              1 hr 28 mins        ██████░░░░░░░░░░░░░░░░░░░   22.49 % 
+MicrosoftOneNote         33 mins             ██░░░░░░░░░░░░░░░░░░░░░░░   08.42 % 
+MicrosoftExcel           28 mins             ██░░░░░░░░░░░░░░░░░░░░░░░   07.25 % 
 
 💻 Operating System: 
-Windows                  6 hrs 28 mins       ███████████████████░░░░░░   76.30 % 
-Linux                    2 hrs               ██████░░░░░░░░░░░░░░░░░░░   23.70 % 
+Linux                    3 hrs 21 mins       █████████████░░░░░░░░░░░░   50.92 % 
+Windows                  3 hrs 13 mins       ████████████░░░░░░░░░░░░░   49.08 % 
 ```
 
 🤖 **AI Coding This Week** 
 
 ```text
-⏱ AI Coding Time: 2 hrs 24 mins (28.36%)
+⏱ AI Coding Time: 1 hr 29 mins (22.71%)
 
-✍️ 658 lines written by AI, 11,591 lines written by hand (5.37% AI-written)
+✍️ 535 lines written by AI, 4,445 lines written by hand (10.74% AI-written)
 
-🔤 1,618,815 Input Tokens, 424,204 Output Tokens
+🔤 833,902 Input Tokens, 216,427 Output Tokens
 
-💵 $21.02 Estimated AI Cost This Week
+💵 $11.22 Estimated AI Cost This Week
 
-🧠 4 AI Sessions, 27 AI Prompts
+🧠 2 AI Sessions, 20 AI Prompts
 
-Opus                     808 lines           █████████████████████████   100.00 % 
+Opus                     594 lines           █████████████████████████   100.00 % 
 
 🔎 AI Coding Insights:
-🧑‍💻 Mostly Hands-On — 5.37% of written lines came from AI
-📚 Verbose Prompter — average 2,930 characters per prompt
-🔁 Iterative Prompter — average 7 prompts per session
-🔍 Hands-On Reviewer — 93.49% of changed lines were hand-edited
+🧑‍💻 Mostly Hands-On — 10.74% of written lines came from AI
+📚 Verbose Prompter — average 3,182 characters per prompt
+🔁 Iterative Prompter — average 10 prompts per session
+🔍 Hands-On Reviewer — 88.22% of changed lines were hand-edited
 ```
 
 **I Mostly Code in PHP** 
@@ -143,5 +143,5 @@ Batchfile                1 repo              █░░░░░░░░░░�
 
 
 
- Last Updated on 15/12/2026 11:54:32 UTC
+ Last Updated on 16/12/2026 05:43:10 UTC
 <!--END_SECTION:waka-->
