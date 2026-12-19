@@ -49,9 +49,9 @@
 
 
 <!--START_SECTION:waka-->
-![Code Time](http://img.shields.io/badge/Code%20Time-3%2C026%20hrs%2056%20mins-blue?style=flat)
+![Code Time](http://img.shields.io/badge/Code%20Time-3%2C028%20hrs%2019%20mins-blue?style=flat)
 
-![AI Code Time](http://img.shields.io/badge/AI%20Code%20Time-94%20hrs%205%20mins-blue?style=flat)
+![AI Code Time](http://img.shields.io/badge/AI%20Code%20Time-94%20hrs%2057%20mins-blue?style=flat)
 
 **🐱 My GitHub Data** 
 
@@ -90,44 +90,45 @@ Sunday                   359 commits         ████░░░░░░░�
 
 ```text
 💬 Programming Languages: 
-Other                    5 hrs 56 mins       ██████████████░░░░░░░░░░░   55.13 % 
-PHP                      2 hrs 18 mins       █████░░░░░░░░░░░░░░░░░░░░   21.33 % 
-Python                   1 hr 49 mins        ████░░░░░░░░░░░░░░░░░░░░░   16.99 % 
-JavaScript               28 mins             █░░░░░░░░░░░░░░░░░░░░░░░░   04.47 % 
-Text                     9 mins              ░░░░░░░░░░░░░░░░░░░░░░░░░   01.46 % 
+Other                    6 hrs 17 mins       █████████░░░░░░░░░░░░░░░░   36.31 % 
+Markdown                 4 hrs 44 mins       ███████░░░░░░░░░░░░░░░░░░   27.42 % 
+PHP                      2 hrs 48 mins       ████░░░░░░░░░░░░░░░░░░░░░   16.20 % 
+Python                   2 hrs 36 mins       ████░░░░░░░░░░░░░░░░░░░░░   15.07 % 
+JavaScript               28 mins             █░░░░░░░░░░░░░░░░░░░░░░░░   02.79 % 
 
 🔥 Editors: 
-NavicatPremium           2 hrs 41 mins       ██████░░░░░░░░░░░░░░░░░░░   25.01 % 
-PhpStorm                 2 hrs 25 mins       ██████░░░░░░░░░░░░░░░░░░░   22.51 % 
-PyCharm                  1 hr 58 mins        █████░░░░░░░░░░░░░░░░░░░░   18.27 % 
-FileZillaFTPClient       1 hr 14 mins        ███░░░░░░░░░░░░░░░░░░░░░░   11.50 % 
-SSH,Telnet,Rlogin,andSUPD53 mins             ██░░░░░░░░░░░░░░░░░░░░░░░   08.27 % 
+Claude Code              6 hrs 18 mins       █████████░░░░░░░░░░░░░░░░   36.44 % 
+PhpStorm                 2 hrs 56 mins       ████░░░░░░░░░░░░░░░░░░░░░   17.04 % 
+NavicatPremium           2 hrs 41 mins       ████░░░░░░░░░░░░░░░░░░░░░   15.60 % 
+PyCharm                  1 hr 58 mins        ███░░░░░░░░░░░░░░░░░░░░░░   11.39 % 
+FileZillaFTPClient       1 hr 19 mins        ██░░░░░░░░░░░░░░░░░░░░░░░   07.70 % 
 
 💻 Operating System: 
-Windows                  8 hrs 38 mins       ████████████████████░░░░░   80.04 % 
-Linux                    2 hrs 9 mins        █████░░░░░░░░░░░░░░░░░░░░   19.96 % 
+Windows                  15 hrs 9 mins       ██████████████████████░░░   87.55 % 
+Linux                    2 hrs 9 mins        ███░░░░░░░░░░░░░░░░░░░░░░   12.45 % 
 ```
 
 🤖 **AI Coding This Week** 
 
 ```text
-⏱ AI Coding Time: 26 mins (4.09%)
+⏱ AI Coding Time: 6 hrs 19 mins (36.56%)
 
-✍️ 146 lines written by AI, 7,821 lines written by hand (1.83% AI-written)
+✍️ 836 lines written by AI, 7,860 lines written by hand (9.61% AI-written)
 
-🔤 551,674 Input Tokens, 110,209 Output Tokens
+🔤 6,894,160 Input Tokens, 1,908,356 Output Tokens
 
-💵 $6.41 Estimated AI Cost This Week
+💵 $81.52 Estimated AI Cost This Week
 
-🧠 2 AI Sessions, 6 AI Prompts
+🧠 9 AI Sessions, 70 AI Prompts
 
-Opus                     146 lines           █████████████████████████   100.00 % 
+Opus                     919 lines           █████████████████████████   100.00 % 
+Sonnet                   0 lines             ░░░░░░░░░░░░░░░░░░░░░░░░░   00.00 % 
 
 🔎 AI Coding Insights:
-🧑‍💻 Mostly Hands-On — 1.83% of written lines came from AI
-📄 Detailed Prompter — average 640 characters per prompt
-🔁 Iterative Prompter — average 3 prompts per session
-🔍 Hands-On Reviewer — 98.2% of changed lines were hand-edited
+🧑‍💻 Mostly Hands-On — 9.61% of written lines came from AI
+📚 Verbose Prompter — average 3,875 characters per prompt
+🔁 Iterative Prompter — average 8 prompts per session
+🔍 Hands-On Reviewer — 89.71% of changed lines were hand-edited
 ```
 
 **I Mostly Code in PHP** 
@@ -143,5 +144,5 @@ Batchfile                1 repo              █░░░░░░░░░░�
 
 
 
- Last Updated on 19/12/2026 16:43:39 UTC
+ Last Updated on 19/12/2026 21:00:31 UTC
 <!--END_SECTION:waka-->
