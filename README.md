@@ -49,9 +49,9 @@
 
 
 <!--START_SECTION:waka-->
-![Code Time](http://img.shields.io/badge/Code%20Time-3%2C028%20hrs%2019%20mins-blue?style=flat)
+![Code Time](http://img.shields.io/badge/Code%20Time-3%2C028%20hrs%2053%20mins-blue?style=flat)
 
-![AI Code Time](http://img.shields.io/badge/AI%20Code%20Time-94%20hrs%2057%20mins-blue?style=flat)
+![AI Code Time](http://img.shields.io/badge/AI%20Code%20Time-95%20hrs%2018%20mins-blue?style=flat)
 
 **🐱 My GitHub Data** 
 
@@ -90,45 +90,45 @@ Sunday                   359 commits         ████░░░░░░░�
 
 ```text
 💬 Programming Languages: 
-Other                    6 hrs 17 mins       ███████████░░░░░░░░░░░░░░   42.11 % 
-PHP                      2 hrs 48 mins       █████░░░░░░░░░░░░░░░░░░░░   18.77 % 
-Python                   2 hrs 36 mins       ████░░░░░░░░░░░░░░░░░░░░░   17.45 % 
-Markdown                 2 hrs 22 mins       ████░░░░░░░░░░░░░░░░░░░░░   15.85 % 
-JavaScript               28 mins             █░░░░░░░░░░░░░░░░░░░░░░░░   03.23 % 
+Other                    5 hrs 52 mins       ███████████░░░░░░░░░░░░░░   43.93 % 
+Python                   2 hrs 29 mins       █████░░░░░░░░░░░░░░░░░░░░   18.63 % 
+PHP                      2 hrs 27 mins       █████░░░░░░░░░░░░░░░░░░░░   18.38 % 
+Markdown                 1 hr 32 mins        ███░░░░░░░░░░░░░░░░░░░░░░   11.47 % 
+JavaScript               34 mins             █░░░░░░░░░░░░░░░░░░░░░░░░   04.26 % 
 
 🔥 Editors: 
-Claude Code              3 hrs 55 mins       ███████░░░░░░░░░░░░░░░░░░   26.30 % 
-PhpStorm                 2 hrs 56 mins       █████░░░░░░░░░░░░░░░░░░░░   19.74 % 
-NavicatPremium           2 hrs 41 mins       █████░░░░░░░░░░░░░░░░░░░░   18.07 % 
-PyCharm                  1 hr 58 mins        ███░░░░░░░░░░░░░░░░░░░░░░   13.27 % 
-FileZillaFTPClient       1 hr 19 mins        ██░░░░░░░░░░░░░░░░░░░░░░░   08.92 % 
+Claude Code              3 hrs 14 mins       ██████░░░░░░░░░░░░░░░░░░░   24.30 % 
+NavicatPremium           2 hrs 50 mins       █████░░░░░░░░░░░░░░░░░░░░   21.31 % 
+PhpStorm                 2 hrs 32 mins       █████░░░░░░░░░░░░░░░░░░░░   18.95 % 
+PyCharm                  1 hr 55 mins        ████░░░░░░░░░░░░░░░░░░░░░   14.40 % 
+FileZillaFTPClient       1 hr 17 mins        ██░░░░░░░░░░░░░░░░░░░░░░░   09.63 % 
 
 💻 Operating System: 
-Windows                  12 hrs 47 mins      █████████████████████░░░░   85.58 % 
-Linux                    2 hrs 9 mins        ████░░░░░░░░░░░░░░░░░░░░░   14.42 % 
+Windows                  11 hrs 48 mins      ██████████████████████░░░   88.29 % 
+Linux                    1 hr 33 mins        ███░░░░░░░░░░░░░░░░░░░░░░   11.71 % 
 ```
 
 🤖 **AI Coding This Week** 
 
 ```text
-⏱ AI Coding Time: 3 hrs 56 mins (26.44%)
+⏱ AI Coding Time: 3 hrs 16 mins (24.47%)
 
-✍️ 820 lines written by AI, 7,860 lines written by hand (9.45% AI-written)
+✍️ 896 lines written by AI, 6,459 lines written by hand (12.18% AI-written)
 
-🔤 4,536,147 Input Tokens, 1,121,955 Output Tokens
+🔤 4,424,626 Input Tokens, 948,011 Output Tokens
 
-💵 $59.72 Estimated AI Cost This Week
+💵 $53.20 Estimated AI Cost This Week
 
-🧠 8 AI Sessions, 54 AI Prompts
+🧠 8 AI Sessions, 38 AI Prompts
 
-Opus                     903 lines           █████████████████████████   100.00 % 
+Opus                     979 lines           █████████████████████████   100.00 % 
 Sonnet                   0 lines             ░░░░░░░░░░░░░░░░░░░░░░░░░   00.00 % 
 
 🔎 AI Coding Insights:
-🧑‍💻 Mostly Hands-On — 9.45% of written lines came from AI
-📚 Verbose Prompter — average 3,640 characters per prompt
-🔁 Iterative Prompter — average 7 prompts per session
-🔍 Hands-On Reviewer — 89.87% of changed lines were hand-edited
+🧑‍💻 Mostly Hands-On — 12.18% of written lines came from AI
+📚 Verbose Prompter — average 3,448 characters per prompt
+🔁 Iterative Prompter — average 5 prompts per session
+🔍 Hands-On Reviewer — 87.1% of changed lines were hand-edited
 ```
 
 **I Mostly Code in PHP** 
@@ -144,5 +144,5 @@ Batchfile                1 repo              █░░░░░░░░░░�
 
 
 
- Last Updated on 21/12/2026 14:36:23 UTC
+ Last Updated on 21/12/2026 22:27:11 UTC
 <!--END_SECTION:waka-->
