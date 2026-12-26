@@ -90,44 +90,43 @@ Sunday                   338 commits         ████░░░░░░░�
 
 ```text
 💬 Programming Languages: 
-Other                    8 hrs 39 mins       ███████████████░░░░░░░░░░   58.22 % 
-Python                   2 hrs 37 mins       ████░░░░░░░░░░░░░░░░░░░░░   17.68 % 
-PHP                      1 hr 42 mins        ███░░░░░░░░░░░░░░░░░░░░░░   11.45 % 
-Markdown                 46 mins             █░░░░░░░░░░░░░░░░░░░░░░░░   05.20 % 
-JSON                     44 mins             █░░░░░░░░░░░░░░░░░░░░░░░░   04.95 % 
+Other                    8 hrs 31 mins       ████████████████░░░░░░░░░   63.84 % 
+Python                   2 hrs 18 mins       ████░░░░░░░░░░░░░░░░░░░░░   17.32 % 
+PHP                      1 hr 12 mins        ██░░░░░░░░░░░░░░░░░░░░░░░   08.98 % 
+JSON                     44 mins             █░░░░░░░░░░░░░░░░░░░░░░░░   05.51 % 
+Text                     14 mins             ░░░░░░░░░░░░░░░░░░░░░░░░░   01.83 % 
 
 🔥 Editors: 
-SSH,Telnet,Rlogin,andSUPD3 hrs 23 mins       ██████░░░░░░░░░░░░░░░░░░░   22.78 % 
-PyCharm                  2 hrs 29 mins       ████░░░░░░░░░░░░░░░░░░░░░   16.82 % 
-Claude Code              2 hrs 2 mins        ███░░░░░░░░░░░░░░░░░░░░░░   13.77 % 
-NavicatPremium           1 hr 54 mins        ███░░░░░░░░░░░░░░░░░░░░░░   12.84 % 
-FileZillaFTPClient       1 hr 47 mins        ███░░░░░░░░░░░░░░░░░░░░░░   12.07 % 
+SSH,Telnet,Rlogin,andSUPD3 hrs 22 mins       ██████░░░░░░░░░░░░░░░░░░░   25.21 % 
+PyCharm                  2 hrs 29 mins       █████░░░░░░░░░░░░░░░░░░░░   18.71 % 
+NavicatPremium           1 hr 54 mins        ████░░░░░░░░░░░░░░░░░░░░░   14.29 % 
+FileZillaFTPClient       1 hr 42 mins        ███░░░░░░░░░░░░░░░░░░░░░░   12.75 % 
+PhpStorm                 1 hr 14 mins        ██░░░░░░░░░░░░░░░░░░░░░░░   09.30 % 
 
 💻 Operating System: 
-Windows                  14 hrs 51 mins      █████████████████████████   100.00 % 
+Windows                  13 hrs 21 mins      █████████████████████████   100.00 % 
 ```
 
 🤖 **AI Coding This Week** 
 
 ```text
-⏱ AI Coding Time: 2 hrs 3 mins (13.79%)
+⏱ AI Coding Time: 1 hr 10 mins (8.78%)
 
-✍️ 1,266 lines written by AI, 1,495 lines written by hand (45.85% AI-written)
+✍️ 1,035 lines written by AI, 1,456 lines written by hand (41.55% AI-written)
 
-🔤 2,582,840 Input Tokens, 605,637 Output Tokens
+🔤 1,001,111 Input Tokens, 332,359 Output Tokens
 
-💵 $29.94 Estimated AI Cost This Week
+💵 $14.82 Estimated AI Cost This Week
 
-🧠 4 AI Sessions, 20 AI Prompts
+🧠 2 AI Sessions, 10 AI Prompts
 
-Opus                     1,301 lines         █████████████████████████   100.00 % 
-Sonnet                   0 lines             ░░░░░░░░░░░░░░░░░░░░░░░░░   00.00 % 
+Opus                     1,035 lines         █████████████████████████   100.00 % 
 
 🔎 AI Coding Insights:
-⚖️ Balanced with AI — 45.85% of written lines came from AI
-📚 Verbose Prompter — average 1,963 characters per prompt
+⚖️ Balanced with AI — 41.55% of written lines came from AI
+📝 Concise Prompter — average 83 characters per prompt
 🔁 Iterative Prompter — average 5 prompts per session
-🔍 Hands-On Reviewer — 57.66% of changed lines were hand-edited
+🔍 Hands-On Reviewer — 62.57% of changed lines were hand-edited
 ```
 
 **I Mostly Code in PHP** 
@@ -143,5 +142,5 @@ Batchfile                1 repo              █░░░░░░░░░░�
 
 
 
- Last Updated on 26/12/2026 17:30:14 UTC
+ Last Updated on 26/12/2026 21:32:09 UTC
 <!--END_SECTION:waka-->
